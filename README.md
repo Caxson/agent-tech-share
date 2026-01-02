@@ -167,8 +167,8 @@ npx http-server -p 8000
 
 欢迎提交 Issue 或 PR 改进本项目。
 
-*   **Author**: Your Name
-*   **Email**: your@email.com
+*   **Author**: Myth Camus
+*   **Email**: camusmyth@gmail.com
 
 ---
 
